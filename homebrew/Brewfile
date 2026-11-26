@@ -7,7 +7,6 @@ tap "ssakihara/tap"
 tap "stablyai/orca"
 
 cask "appcleaner"
-cask "bitwarden"
 cask "docker-desktop"
 cask "font-hack-nerd-font"
 cask "font-hackgen"
