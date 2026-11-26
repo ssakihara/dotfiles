@@ -95,7 +95,7 @@ dotfile は symlink でリポジトリ実体に直結しているため、リポ
 
 ## Layout
 
-```
+```sh
 .
 ├── install.sh            # 新規 Mac 用 seed スクリプト (Homebrew/mise 導入 → mise bootstrap)
 ├── mise.toml             # bootstrap 定義のエントリポイント (packages / dotfiles / defaults / launchd / tasks)
@@ -147,4 +147,3 @@ mise のグローバルツールは `mise/global.toml` の `[tools]` で宣言�
 - cask を `[bootstrap.packages]` ではなく Brewfile で管理しているのは、mise (2026.7.5 時点) の cask 実装が brew でインストール済みの cask を認識できず、installer 型 cask にも非対応のため。
 - `[bootstrap.macos.defaults]` の値は現在の Mac の `defaults read` から取得したものを反映している。
 mise で宣言できない設定 (array / dict / `-currentHost` / sudo が必要なもの) は `scripts/macos-extra.sh` に集約している。
-
