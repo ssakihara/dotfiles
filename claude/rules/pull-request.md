@@ -1,5 +1,11 @@
 # PR 作成規約
 
+## ドラフト
+
+PR は必ずドラフトで作成すること。
+`gh pr create` に `--draft` を付与する。
+Ready for review への変更はユーザーが行うため、指示がない限り `gh pr ready` を実行しない。
+
 ## アサインとレビュワー
 
 PR 作成時は必ず自分をアサインし、GitHub Copilot をレビュワーに設定すること。
@@ -8,7 +14,7 @@ PR 作成時は必ず自分をアサインし、GitHub Copilot をレビュワ�
 - レビュワー: Copilot は `gh` のサブコマンドでは設定できないため、`add-copilot-reviewer.sh` で追加する
 
 ```sh
-gh pr create --base <base> --assignee @me --title "..." --body "..."
+gh pr create --draft --base <base> --assignee @me --title "..." --body "..."
 ```
 
 `gh pr edit` は引数を省略すると現在のブランチの PR を対象にする。
