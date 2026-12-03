@@ -9,7 +9,7 @@ Ready for review への変更はユーザーが行うため、指示がない限
 ## PR 作成前のレビュー
 
 PR を作成する前に、rules/agents.md の「コードレビュー」に従い `/security-review`・`/code-review`・`/load-review` の3つを通すこと。
-must の指摘が残っている状態で PR を作成してはならない。
+rules/code-review.md の「指摘の扱い」で PR 作成前に直すとした指摘が残っている状態で、PR を作成してはならない。
 
 ## アサインとレビュワー
 
