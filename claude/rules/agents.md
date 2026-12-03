@@ -53,7 +53,7 @@ PR を作成する前（`gh pr create` の実行前）と、ユーザーから�
 **サブエージェント（coder 等）が変更を行った場合も同様。**
 
 1. 公式 `/security-review`
-2. 公式 `/code-review`
+2. 公式 `/code-review`（effort は `medium` を指定して `/code-review medium` で実行する）
 3. `/load-review`
 
 3つともメインモデルが Skill ツールで実行する。
