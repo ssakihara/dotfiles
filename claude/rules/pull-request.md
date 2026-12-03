@@ -6,6 +6,11 @@ PR は必ずドラフトで作成すること。
 `gh pr create` に `--draft` を付与する。
 Ready for review への変更はユーザーが行うため、指示がない限り `gh pr ready` を実行しない。
 
+## PR 作成前のレビュー
+
+PR を作成する前に、rules/agents.md の「コードレビュー」に従い `/security-review`・`/code-review`・`/load-review` の3つを通すこと。
+must の指摘が残っている状態で PR を作成してはならない。
+
 ## アサインとレビュワー
 
 PR 作成時は必ず自分をアサインし、GitHub Copilot をレビュワーに設定すること。
