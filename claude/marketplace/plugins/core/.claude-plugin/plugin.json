@@ -1,0 +1,7 @@
+{
+  "name": "core",
+  "description": "MCP サーバーなどの共通設定",
+  "author": {
+    "name": "ssakihara"
+  }
+}

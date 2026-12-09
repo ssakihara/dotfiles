@@ -9,6 +9,8 @@ tools:
   - Edit
   - Write
   - WebFetch
+  - mcp__plugin_core_context7__resolve-library-id
+  - mcp__plugin_core_context7__query-docs
 model: sonnet
 ---
 

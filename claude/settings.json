@@ -46,7 +46,16 @@
   },
   "enabledPlugins": {
     "example-skills@anthropic-agent-skills": true,
-    "typescript-lsp@claude-plugins-official": true
+    "typescript-lsp@claude-plugins-official": true,
+    "core@ssakihara": true
+  },
+  "extraKnownMarketplaces": {
+    "ssakihara": {
+      "source": {
+        "source": "directory",
+        "path": "~/.claude/marketplace"
+      }
+    }
   },
   "language": "japanese",
   "plansDirectory": "./plans",

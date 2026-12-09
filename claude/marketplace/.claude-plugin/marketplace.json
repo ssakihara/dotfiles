@@ -1,0 +1,14 @@
+{
+  "name": "ssakihara",
+  "description": "dotfiles で管理する個人用プラグイン",
+  "owner": {
+    "name": "ssakihara"
+  },
+  "plugins": [
+    {
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "MCP サーバーなどの共通設定"
+    }
+  ]
+}
