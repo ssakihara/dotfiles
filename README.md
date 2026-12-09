@@ -122,6 +122,10 @@ dotfile は symlink でリポジトリ実体に直結しているため、リポ
 ```sh
 gh skill install anthropics/skills pdf --agent claude-code --scope user
 gh skill install cli/cli skills/gh --agent claude-code --scope user
+gh skill install DietrichGebert/ponytail skills/ponytail --agent claude-code --scope user
+gh skill install DietrichGebert/ponytail skills/ponytail-audit --agent claude-code --scope user
+gh skill install DietrichGebert/ponytail skills/ponytail-debt --agent claude-code --scope user
+gh skill install DietrichGebert/ponytail skills/ponytail-review --agent claude-code --scope user
 gh skill install github/gh-stack gh-stack --agent claude-code --scope user
 gh skill install kepano/obsidian-skills skills/obsidian-bases --agent claude-code --scope user
 gh skill install kepano/obsidian-skills skills/obsidian-cli --agent claude-code --scope user
