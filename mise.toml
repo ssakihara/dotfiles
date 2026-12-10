@@ -54,6 +54,8 @@
 "~/.gitconfig_private" = { source = "git/gitconfig_private", mode = "symlink" }
 "~/.gitignore_global" = { source = "git/gitignore_global", mode = "symlink" }
 "~/.bin/git-sync-upstream" = { source = "bin/git-sync-upstream", mode = "symlink" }
+# docker コマンドは Podman の互換 CLI で代替する
+"~/.bin/docker" = { source = "/opt/podman/bin/podman", mode = "symlink" }
 "~/.pg_service.conf" = { source = "postgres/pg_service.conf", mode = "symlink" }
 # mise は <repo>/mise/config.toml を auto-discovery してしまうため global.toml と命名している
 "~/.config/mise/config.toml" = { source = "mise/global.toml", mode = "symlink" }
