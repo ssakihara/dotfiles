@@ -4,7 +4,6 @@
 # formulae / formula 用 tap は mise.toml の [bootstrap.*] 側で管理する。
 # cask 専用 tap のみこのファイルで宣言する。
 tap "ssakihara/tap"
-tap "stablyai/orca"
 
 cask "appcleaner"
 cask "docker-desktop"
@@ -18,7 +17,6 @@ cask "obsidian"
 cask "raycast"
 cask "ssakihara/tap/sayu", trusted: true
 cask "ssakihara/tap/snapdock", trusted: true
-cask "stablyai/orca/orca", trusted: true
 cask "visual-studio-code"
 
 # VSCode 拡張機能 (エクスポート: code --list-extensions | sort -f)
