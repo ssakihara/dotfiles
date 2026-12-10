@@ -96,7 +96,8 @@ package.json
 ### 公式ドキュメントの参照
 
 一般的な Nuxt の API 仕様・パターン（useFetch のオプション、definePageMeta、ミドルウェア等）は本ファイルには記載しない。
-必要になった時点で、**WebFetch ツール**で公式の LLM 向けインデックス https://nuxt.com/llms.txt を取得して該当ドキュメントの URL を特定し、同じく WebFetch で取得して参照すること（curl 等のシェルコマンドは使わない）。
+必要になった時点で、**Context7**（`query-docs` に libraryId `/nuxt/nuxt`、version `4` を指定）で公式ドキュメントを参照すること。
+Context7 で見つからない場合のみ、**WebFetch ツール**で https://nuxt.com/llms.txt から該当ドキュメントの URL を特定して取得する（curl 等のシェルコマンドは使わない）。
 取得できない環境では、指示書と本ファイルの規約の範囲で実装し、不明点は報告して終了する。
 **公式ドキュメントと本ファイルのチーム固有規約が矛盾する場合、チーム固有規約を優先する。**
 

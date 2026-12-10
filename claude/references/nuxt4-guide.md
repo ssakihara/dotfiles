@@ -1,7 +1,8 @@
 # Nuxt 4 チーム固有ガイド
 
 公式ドキュメントにある一般的な API 仕様・パターンは本ファイルに記載しない。
-必要な場合は **WebFetch ツール**で https://nuxt.com/llms.txt から該当ドキュメントの URL を特定し、同じく WebFetch で取得して参照すること（curl 等のシェルコマンドは使わない）。
+必要な場合は **Context7**（`query-docs` に libraryId `/nuxt/nuxt`、version `4` を指定）で参照すること。
+Context7 で見つからない場合のみ、**WebFetch ツール**で https://nuxt.com/llms.txt から該当ドキュメントの URL を特定して取得する（curl 等のシェルコマンドは使わない）。
 本ファイルには**公式にない、または公式と異なるチーム固有パターンのみ**を記載する。
 
 ## サーバーAPIバリデーション
