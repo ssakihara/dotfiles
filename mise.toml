@@ -96,6 +96,8 @@ NSAutomaticPeriodSubstitutionEnabled = false
 NSAutomaticQuoteSubstitutionEnabled = false
 ApplePressAndHoldEnabled = false
 AppleEnableSwipeNavigateWithScrolls = true
+# ウインドウのズーム (タイトルバーのダブルクリック) のアニメーションを実質なくす
+NSWindowResizeTime = 0.001
 "com.apple.mouse.tapBehavior" = 1
 "com.apple.mouse.scaling" = 1.5
 "com.apple.trackpad.scaling" = 2.0
@@ -111,6 +113,13 @@ show-recents = false
 mru-spaces = false
 mineffect = "scale"
 tilesize = 64
+# ホットコーナー: 右上 = 画面をロック (13)
+wvous-tr-corner = 13
+wvous-tr-modifier = 0
+
+# 壁紙のクリックでウインドウを退かせてデスクトップを出す動作を、ステージマネージャ使用時のみにする
+[bootstrap.macos.defaults."com.apple.WindowManager"]
+EnableStandardClickToShowDesktop = false
 
 [bootstrap.macos.defaults."com.apple.finder"]
 _FXShowPosixPathInTitle = true

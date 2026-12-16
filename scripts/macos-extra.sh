@@ -32,6 +32,10 @@ defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 65 \
 activateSettings="/System/Library/PrivateFrameworks/SystemAdministration.framework/Resources/activateSettings"
 [ -x "$activateSettings" ] && "$activateSettings" -u || true
 
+# AppleInterfaceStyle は defaults write だけでは再ログインまで画面に反映されないため、
+# System Events 経由で即時に切り替える (初回は「オートメーション」の許可ダイアログが出る)
+/usr/bin/osascript -e 'tell application "System Events" to tell appearance preferences to set dark mode to true' || true
+
 # sudo を Touch ID で認証可能にする (macOS ネイティブの sudo_local 機構)
 if ! sudo grep -qs '^auth.*pam_tid\.so' /etc/pam.d/sudo_local 2>/dev/null; then
   printf 'auth       sufficient     pam_tid.so\n' | sudo tee /etc/pam.d/sudo_local >/dev/null
@@ -58,4 +62,4 @@ sudo /bin/launchctl disable "system/com.apple.Spotlight" || true
 # symbolichotkeys の無効化が実行中のプロセスに反映されない
 /usr/bin/killall cfprefsd >/dev/null 2>&1 || true
 /usr/bin/killall Spotlight >/dev/null 2>&1 || true
-/usr/bin/killall Dock Finder SystemUIServer >/dev/null 2>&1 || true
+/usr/bin/killall Dock Finder SystemUIServer WindowManager >/dev/null 2>&1 || true
