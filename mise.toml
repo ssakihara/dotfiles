@@ -120,6 +120,8 @@ wvous-tr-modifier = 0
 # 壁紙のクリックでウインドウを退かせてデスクトップを出す動作を、ステージマネージャ使用時のみにする
 [bootstrap.macos.defaults."com.apple.WindowManager"]
 EnableStandardClickToShowDesktop = false
+# 画面端へのドラッグでタイル表示させない (有効だと隣のデスクトップへの移動に2回の押し込みが必要になる)
+EnableTilingByEdgeDrag = false
 
 [bootstrap.macos.defaults."com.apple.finder"]
 _FXShowPosixPathInTitle = true
